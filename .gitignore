@@ -1,0 +1,30 @@
+# ── Blender autosave / backup files ─────────────────────────────────────────
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+*.blend.lock
+
+# Blender Python script caches
+__pycache__/
+*.pyc
+
+# Operating system noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor folders (in case you ever poke at scripts here)
+.vscode/
+.idea/
+
+# Render / bake output folders — uncomment if these grow large and you don't
+# want them in version control. Leaving them tracked for now so renders sit
+# next to the .blend that produced them.
+# Renders/
+# Bakes/
+
+# Temp / scratch files
+*.tmp
+*.bak
+*.swp
